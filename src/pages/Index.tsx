@@ -13,6 +13,7 @@ import {
   Users,
 } from "lucide-react";
 import AboutBento from "@/components/AboutBento";
+import HeroBackground from "@/components/HeroBackground";
 import Layout from "@/components/Layout";
 import PauseMotionButton from "@/components/PauseMotionButton";
 import PostCard from "@/components/PostCard";
@@ -81,10 +82,15 @@ const Index = () => {
   return (
     <Layout>
       {/* ------------------------------------------------------------- Hero */}
+      {/* `isolate` gives the background its own stacking context, so its
+          negative z-index stays above the page and below the copy. The extra
+          bottom padding is room for the video to fade out under. */}
       <section
         aria-labelledby="hero-h"
-        className="px-6 pt-[clamp(128px,17vw,176px)] text-center"
+        className="relative isolate px-6 pb-[clamp(24px,4vw,48px)] pt-[clamp(128px,17vw,176px)] text-center"
       >
+        <HeroBackground />
+
         {/* Legacy anchor: "/#home" was linkable on the previous site. */}
         <span id="home" aria-hidden="true" className="block h-0" />
 

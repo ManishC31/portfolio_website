@@ -11,6 +11,7 @@
     "preview": "vite preview",
     "shots": "node scripts/capture-shots.mjs",
     "portrait": "node scripts/generate-portrait.mjs",
+    "hero-video": "node scripts/generate-hero-video.mjs",
     "test": "vitest run",
     "test:watch": "vitest"
   },

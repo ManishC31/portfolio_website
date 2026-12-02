@@ -3,8 +3,9 @@ import { useSyncExternalStore } from "react";
 /*
  * The "Pause animations" switch.
  *
- * Anything that moves on its own for more than a few seconds (the stack
- * marquee, the rotating hero phrase, the loops inside the project mockups)
+ * Anything that moves on its own for more than a few seconds (the hero video,
+ * the stack marquee, the rotating hero phrase, the loops inside the project
+ * mockups)
  * needs a way to be stopped — WCAG 2.2.2. Hover-to-pause does not count: it is
  * unreachable from a keyboard and useless on touch.
  *
